@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;500&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at top right, #222, #000);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #d4af37, #c89b3c);
+    text-align: center;
+    padding: 40px 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 36px;
+    color: #fff;
+    margin: 0;
+}
+
+header .tagline {
+    font-size: 16px;
+    color: #f4e3a1;
+    margin-top: 5px;
+}
+
+/* Container */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.reservation-form {
+    background: #1a1a1a;
+    border-radius: 15px;
+    padding: 30px 40px;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.reservation-form h2 {
+    text-align: center;
+    font-family: "Playfair Display", serif;
+    color: #d4af37;
+    margin-top: 0;
+}
+
+/* Fieldset Styling */
+fieldset {
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255,255,255,0.02);
+}
+
+legend {
+    color: #f4e3a1;
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 8px;
+    margin-top: 5px;
+    background: #2b2b2b;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+    border-color: #d4af37;
+    box-shadow: 0 0 8px rgba(212,175,55,0.4);
+}
+
+/* Radio buttons */
+.radio-group {
+    margin-top: 10px;
+}
+
+input[type="radio"] {
+    margin-right: 6px;
+}
+
+label[for^="breakfast_"] {
+    margin-right: 15px;
+    color: #eee;
+}
+
+/* Submit button */
+.submit-wrap {
+    text-align: center;
+    margin-top: 30px;
+}
+
+input[type="submit"] {
+    background: linear-gradient(90deg, #c89b3c, #d4af37);
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    padding: 14px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(212,175,55,0.4);
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(90deg, #d4af37, #e8c35c);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(212,175,55,0.6);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #111;
+    color: #888;
+    font-size: 12px;
+    padding: 10px 0;
+    border-top: 1px solid #333;
+}
